@@ -1,0 +1,8 @@
+{
+  "scope": "Itanium C++ / Rust 符号名还原器，解析 _Z<len><ident><sig> 前缀并严格校验长度前缀不越过符号末尾。",
+  "domain": "合法 _Z 长度前缀符号、截断长度与非 _Z 输入共 24 组符号名还原。",
+  "mutant": [
+    "    if name_len <= 0 || pos + name_len > sym.len {",
+    "    if name_len <= 0 || pos > sym.len {"
+  ]
+}
