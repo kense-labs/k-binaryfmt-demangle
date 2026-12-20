@@ -1,6 +1,6 @@
 # k-binaryfmt-demangle
 
-K1168 · 符号名还原 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1168 · 符号名还原 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Itanium C++ / Rust 符号名还原器，解析 _Z<len><ident><sig> 前缀并严格校验长度前缀不越过符号末尾。
 
@@ -11,7 +11,7 @@ Itanium C++ / Rust 符号名还原器，解析 _Z<len><ident><sig> 前缀并严�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import binaryfmt_demangle;`：
 
 ```sh
-k add kense-labs/k-binaryfmt-demangle --version "^0.1.0"
+k add kense-labs/k-binaryfmt-demangle --version "^0.1.1"
 k lock
 k audit
 ```
