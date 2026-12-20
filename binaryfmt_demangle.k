@@ -1,7 +1,7 @@
 namespace binaryfmt_demangle;
 
 import std;
-import .internal.core;
+import .internal.binaryfmt_demangle_core;
 
 struct Demangled {
     ok:          bool = false,
@@ -22,7 +22,7 @@ fn decode_name(sym: const u8[:]) -> Demangled {
     }
     var pos:      i64 = 2;
     var name_len: i64 = 0;
-    while pos < sym.len && core::is_digit(sym[pos]) {
+    while pos < sym.len && binaryfmt_demangle_core::is_digit(sym[pos]) {
         let d: i64 = sym[pos] - 48;
         name_len = name_len * 10 + d;
         pos += 1;

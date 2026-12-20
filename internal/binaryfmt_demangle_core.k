@@ -1,4 +1,4 @@
-namespace core;
+namespace binaryfmt_demangle_core;
 
 import std;
 
