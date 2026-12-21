@@ -10,13 +10,13 @@ struct Demangled {
     ident_len:   i64  = 0,
 }
 
-fn demangle_diagnostic(rc: i64) -> const u8[:] {
+inline fn demangle_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "symbol does not start with Itanium _Z prefix"; }
     return "mangled identifier length prefix invalid or truncated";
 }
 
-fn decode_name(sym: const u8[:]) -> Demangled {
+inline fn decode_name(sym: const u8[:]) -> Demangled {
     if sym.len < 4 || sym[0] != 95 || sym[1] != 90 {
         return Demangled { ok: false, rc: 1, .. };
     }
